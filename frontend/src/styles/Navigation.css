@@ -1,0 +1,68 @@
+/* Navigation.css */
+.custom-navbar {
+  padding: 0.5rem 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.custom-navbar .navbar-brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.custom-navbar .nav-link {
+  margin: 0 0.5rem;
+  font-weight: 500;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover {
+  background-color: rgba(0,0,0,0.05);
+}
+
+.custom-navbar .nav-link.active {
+  font-weight: bold;
+  color: #0d6efd !important;
+  background-color: rgba(13, 110, 253, 0.1);
+}
+
+.user-role {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  font-style: italic;
+}
+
+/* Estilos para el offcanvas */
+.offcanvas-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.offcanvas-title {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Estilos responsivos */
+@media (max-width: 991px) {
+  .custom-navbar .d-flex {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #dee2e6;
+  }
+  
+  .custom-navbar .nav-link {
+    margin: 0.25rem 0;
+    padding: 0.5rem 1rem;
+  }
+}
+
+/* Mejoras visuales generales */
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+}
+
+.btn-outline-danger {
+  border-width: 2px;
+  font-weight: 500;
+}

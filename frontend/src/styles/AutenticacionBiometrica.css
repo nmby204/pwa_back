@@ -1,0 +1,45 @@
+.autenticacion-container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 40px;
+  background: #f5f6fa;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.autenticacion-container h2 {
+  margin-bottom: 30px;
+  color: #2f3640;
+  font-size: 24px;
+}
+
+.pin-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.pin-container input {
+  padding: 10px 15px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: 1px solid #dcdde1;
+  text-align: center;
+}
+
+.pin-container button {
+  padding: 10px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background: #0097e6;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.pin-container button:hover {
+  background: #40739e;
+}
